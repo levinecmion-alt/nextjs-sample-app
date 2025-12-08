@@ -23,7 +23,7 @@ const isAuthPage = createRouteMatcher([
 // Improve security with Arcjet
 const aj = arcjet.withRule(
   detectBot({
-    mode: 'LIVE',
+    mode: 'DEV',
     // Block all bots except the following
     allow: [
       // See https://docs.arcjet.com/bot-protection/identifying-bots
